@@ -1,0 +1,8 @@
+# Build outputs
+old_book_system
+old_book_system.exe
+*.o
+
+# Local application data (may contain usernames/passwords)
+users.txt
+books.txt
